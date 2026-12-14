@@ -1,0 +1,19 @@
+/// Barrel file for the shared widget library.
+export 'app_bottom_nav.dart';
+export 'app_button.dart';
+export 'app_scaffold.dart';
+export 'app_search_field.dart';
+export 'brand_logo.dart';
+export 'dark_header.dart';
+export 'info_row.dart';
+export 'points_widgets.dart';
+export 'product_artwork.dart';
+export 'product_card.dart';
+export 'quantity_stepper.dart';
+export 'section_header.dart';
+export 'states.dart';
+export 'status_bar_style.dart';
+export 'status_chip.dart';
+export 'surface_card.dart';
+export 'user_avatar.dart';
+export 'warehouse_thumbnail.dart';

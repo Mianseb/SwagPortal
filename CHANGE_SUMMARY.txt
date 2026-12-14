@@ -1,0 +1,24 @@
+SwagHub Portal source update
+
+Included:
+- Updated lib/features/portal/presentation/help_support_page.dart.
+- Completed the Access & onboarding form to match the supplied screenshots:
+  request type chips; site code; division; country; go-live date picker;
+  headcount; approving manager alias; per-line admin aliases/job levels;
+  optional opening-stock and additional-information fields; optional image
+  attachments (up to 10, JPG/JPEG/PNG/WebP, max 2 MB each); validation.
+- Added separate Raise request and Send to team actions. Both explicitly state
+  that the request is only prepared locally because no support API is present.
+- Removed the active custom translation dictionary from lib/l10n/app_strings.dart.
+  The tr() extension remains as a localization integration point and currently
+  returns the English source string. LocaleCubit and language-selection
+  structure are retained for future implementation.
+- Included the supplied pubspec.yaml.
+
+Limitations:
+- This archive contains lib/ and pubspec.yaml only, not Android/iOS/web folders,
+  assets, or the rest of the complete Flutter project.
+- Flutter/Dart SDK is not installed in this environment, so flutter pub get,
+  dart format, flutter analyze, tests, and a device build could not be run.
+- No real support request is transmitted. A backend/API integration is needed
+  before Raise request or Send to team can submit to an actual support team.

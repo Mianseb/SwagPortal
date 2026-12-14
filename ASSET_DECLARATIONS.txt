@@ -1,0 +1,11 @@
+Add these entries under the existing flutter: assets: section in pubspec.yaml.
+Do not replace the rest of your pubspec.yaml.
+
+  assets:
+    - assets/amazon_a_to_z_logo.png
+    - assets/branding/
+    - assets/artwork/
+    - assets/swag_shop.png
+    - assets/my_orders.png
+    - assets/transactions.png
+    - assets/help_support.png

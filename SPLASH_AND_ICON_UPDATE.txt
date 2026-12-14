@@ -1,0 +1,20 @@
+SwagHub Portal branding update
+
+1) App icon
+- New master icon: assets/branding/swaghub_app_icon.png
+- Android legacy density icons and Android adaptive icon resources are included.
+- Launcher label is now "SwagHub Portal".
+
+2) Native splash
+- Android native launch background uses midnight navy (#071426) and the SwagHub mark.
+- Android 12+ splash theme resources are included under values-v31.
+
+3) Animated in-app splash
+- After Flutter's first frame, AnimatedStartupSplash appears for approximately 3.3 seconds.
+- It uses a custom-painted network/core animation with moving signal points, inspired by the supplied Living System reference.
+- No additional Flutter package is required.
+
+Important:
+- This source archive was assembled from the latest supplied lib + pubspec archive and the most recent complete Android/assets project archive available in this conversation. The latest supplied archive itself contained only lib/ and pubspec.yaml.
+- Run `flutter pub get`, then `flutter analyze`, then `flutter run` in your local Flutter environment.
+- Android native splash resources are configured directly; no splash-generation command is required.
